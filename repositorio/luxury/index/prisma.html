@@ -1,0 +1,138 @@
+<html lang="es">
+    <!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>| PRISMA NAILS |</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+        <div class="logo">PRISMA NAILS</div>
+        
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Agendar</a></li>
+        </ul>
+    </nav>
+</header>
+    <main>
+        <section id="hero">
+            <h1>Mas que un spa, tu espacio de desconexión</h1>
+            <p>Precisión técnica y arte en cada detalle.</p>
+        </section>
+        <section id="servicios">
+            <article>
+                <h2>Uñas Acrilicas</h2>
+                <p>Diseño duradero con acabado profesional.</p>
+                <h2>$30.000</h2>
+            </article>
+            <article>
+                <h2>Press on</h2>
+                <p>Caras, líneas, formas psicodélicas o punteros.</p>
+                <h2>$45.000</h2>
+            </article>
+            <article>
+                <h2>Poligel/Acrigel</h2>
+                <p>Híbrido que combina la durabilidad del acrílico y la flexibilidad del gel, más ligero.</p>
+                <h2>$35.000</h2>
+            </article>
+            <article>
+                <h2>Baby Boomer</h2>
+                <p>Degradado suave, muy elegante.</p>
+                <h2>$30.000</h2>
+            </article>
+            <article>
+                <h2>Efecto Espejo/Cromo</h2>
+                <p>Polvos especiales para un acabado metálico y moderno.</p>
+                <h2>$30.000</h2>
+            </article>
+        </section>
+        <figure class="galeria">
+            <div class="contenedor-fotos">
+                <img src="assets/galeria/acrilicas.jpg" alt="Diseño Uñas acrilicas ">
+                <img src="assets/galeria/press.jpg" alt="Uñas Press On">
+                <img src="assets/galeria/polygel.jpg" alt="Manicura francesa moderna">
+                <img src="assets/galeria/boomer.jpg" alt=" Degradado suave, muy elegante.">
+                <img src="assets/galeria/espejo.jpg" alt="Polvos especiales para un acabado metálico y moderno.">
+            </div>
+            <figcaption>Nuestros últimos diseños realizados en la sede Castilla.</figcaption>
+        </figure>
+       <section id="contacto" class="container mt-5">
+        <article class="form-box shadow p-4 rounded bg-white">
+            <h2 class="text-center mb-4">Agendar Cita - Prisma Nails</h2>
+        
+            <form id="appointmentForm">
+                <div class="mb-3">
+                    <label for="clientName" class="form-label">Nombre Completo</label>
+                    <input type="text" id="clientName" class="form-control" placeholder="Ej: Carolina correa" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="serviceType" class="form-label">Tipo de Servicio</label>
+                    <select id="serviceType" class="form-select" required>
+                        <option value="" disabled selected>Selecciona un servicio</option>
+                        <option value="acrilicas">Uñas Acrílicas</option>
+                        <option value="press">Press On</option>
+                        <option value="poligel">Poligel/Acrigel</option>
+                        <option value="boomer">Baby Boomer</option>
+                        <option value="efecto espejo">Efecto Espejo/Cromo</option>
+                    </select>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label for="appointmentDate" class="form-label">Fecha</label>
+                        <input type="date" id="appointmentDate" class="form-control" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="appointmentTime" class="form-label">Hora</label>
+                        <input type="time" id="appointmentTime" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="notes" class="form-label">Notas o Diseño Especial</label>
+                    <textarea id="notes" class="form-control" rows="3"
+                    placeholder="Cuéntanos si quieres algún diseño en especial..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-2">Confirmar Cita</button>
+            </form>
+        </article>
+    </section>
+    </main>
+    <footer class="pie-pagina">
+    <div class="footer-contenido">
+        <div class="footer-info">
+            <h3>Prisma Nails</h3>
+            <p>Belleza y cuidado para tus manos.</p>
+        </div>
+        
+        <div class="footer-contacto">
+            <h4>Contacto</h4>
+            <p>📍 Castilla, Medellín</p>
+            <p>📞 +57 300 000 0000</p>
+        </div>
+
+        <div class="footer-redes">
+            <h4>Síguenos</h4>
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+        </div>
+    </div>
+    
+    <div class="footer-derechos">
+        <p>&copy; 2026 Prisma Nails - Todos los derechos reservados.</p>
+    </div>
+</footer>
+</body>
+</html>
